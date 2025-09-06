@@ -1,0 +1,189 @@
+{
+    "nav":[
+        {
+            "title": "Home"
+        },
+        {
+            "title": "About"
+        },
+        {
+            "title": "Services"
+        },
+        {
+            "title": "Product"
+        },
+        {
+            "title": "contact"
+        }
+      
+       
+    ],
+    "Hmoe":{
+        
+            "title": "Innovation Meets Excellence",
+            "subtitle": "Excellence in Every Line of Code",
+            "description": "Leading software development, QA testing, and digital solutions across multiple industries",
+            "buttonText": "Start Your Project",
+            "buttonText2": "View Our App"
+
+
+    
+    },
+    "about": {
+        "title": "About Munjiz Business Solutions",
+        "description": "Based in Khartoum, Sudan, we are a leading software development company specializing in innovative digital solutions across multiple industry sectors. Our expert team combines cutting-edge technology with comprehensive quality assurance to deliver world-class software solutions.",
+        "label":[
+            {
+                "number": "100+",
+                "text": "Projects Completed"
+            },
+            {
+                "number": "50+",
+                "text": "Happy Clients"
+            },
+            {
+                "number": "10+",
+                "text": "Industry Experts"
+            },
+            {
+                "number": "5+",
+                "text": "Years of Experience"
+            }
+        ]
+       
+
+    }, "Services":{
+            "title": "Our Core Services",
+            "subtitle": " We provide comprehensive software development and testing services that drive digital transformation for businesses across various industries.",
+            "service1": {
+                "title": "Custom Software Development",
+                "description": "Tailored software solutions to meet your unique business needs, leveraging the latest technologies and best practices.",
+                "features": ["React.js Applications", "Full-Stack Development", "API Integration", "Cloud Solutions"]
+            },
+            "service2": {
+                "title": "Quality Assurance & Testing",
+                "description": "Comprehensive QA services to ensure your software is reliable, efficient, and meets the highest quality standards.",
+                "features": ["Automated Testing", "Performance Testing", "Security Testing", "Load Testing"]
+            },
+            "service3": {
+                "title": "Digital Transformation",
+                "description": "Helping businesses embrace digital technologies to enhance operations, improve customer experiences, and drive growth.",
+                "features": ["Cloud Migration", "Data Analytics", "AI Integration", "Process Automation"]
+            },
+            "service4": {
+                "title": "Consulting & Strategy",
+                "description": "Expert advice and strategic planning to help you navigate the complexities of technology and achieve your business goals.",
+                "features": ["Business Analysis", "IT Strategy", "Change Management", "Risk Assessment"]
+            }
+        },
+        "Product": {
+            "title": "Our Flagship Product",
+            "subtitle": "🚖 Taxi & Delivery App Platform.",
+            "description":" A comprehensive mobile ecosystem designed for taxi and delivery services. This sophisticated platform demonstrates our capability to deliver complex, real-world solutions serving thousands of users daily.",
+            "productFeatures":[
+               "Real-time GPS tracking and navigation",
+               "Secure payment gateway integration",
+               "Multi-platform compatibility (iOS/Android)",
+               "Advanced booking and scheduling system",
+               "Driver and customer management dashboard",
+               "Analytics and reporting tools",
+               "24/7 customer support integration",
+               "Fleet management and optimization",
+               "Dynamic pricing algorithms",
+                "In-app communication between drivers and customers"
+            ],
+            "ProductInterface":{
+                "title": "Munjiz Taxi",
+                "description": "Your ride is 3 mins away",
+                "carModel": "Toyota Camry",
+                "carNumber": "ABC-123",
+                "features": [
+                    "Track Live Location",
+                    "Pay Securely",
+                    "Call Driver"
+                ]
+              
+
+
+            },
+              "buttonText": "Start Your Project",
+                "buttonText2": " Learn More"
+        },
+        "IndustriesServe": {
+            "title": "Industries We Serve",
+            "description": "Our expertise spans across critical industries, delivering specialized solutions that meet sector-specific requirements and compliance standards.",
+            "domains": [
+                {
+                    "title": "Banking & Finance",
+                    "description": "Secure financial applications with advanced encryption, compliance standards, and real-time transaction processing"
+                },
+                {
+                    
+                    "title": "Healthcare",
+                    "description": "HIPAA-compliant healthcare solutions for patient management, electronic health records, and telemedicine platforms"
+                },
+                {
+                    "title": "Government",
+                    "description": "Robust governance systems for public sector efficiency, citizen services, and digital transformation initiatives."
+                },
+                {
+                    "title": "Technology",
+                    "description": "Cutting-edge tech solutions for startups and enterprise-level organizations with scalable architecture."
+                }
+            ]
+       
+         }
+         ,
+    "TechSection": {
+        "title": "Technology Stack",
+        "subtitle1": "Frontend",
+        "subtitle2": "Backend",
+        "subtitle3": "Mobile & Cloud"
+    },
+    "Contact": {
+        "title": "Get in Touch",
+        "description": "Ready to transform your business with innovative software solutions? Contact us today to discuss your project and discover how we can help you achieve your goals.",
+        "ContactInformation": "Contact Information",
+        "TQu":"Why Choose Munjiz?",
+        "quMap":[
+           "Expert team with 10+ years experience",
+           "Proven track record across multiple industries",
+           "Agile development methodology",
+           "24/7 support and maintenance",
+           "Competitive pricing and flexible terms",
+           "ISO 9001:2015 certified quality management"
+        ],
+        "ContactForm":{
+            "FormTitle": "Start Your Project",
+            "Name": "Your Name *",
+            "Email": "Your Email *",
+            "Company": "Company Name",
+            "Service": "Select Service",
+            "Message": "Your Message *",
+            "textareaPlaceholder": "Tell us about your project... *",
+            "Submit": "Send Message"
+        },
+        "selectOptions": {
+            "placeholder": "Select Service",
+            "option1": "Software Development",
+            "option2": "QA Testing",
+            "option3": "UAT Testing",
+            "option4": "IT Outsourcing",
+            "option5": "Technical Consulting"
+        },
+        "SubmitNote": "* Required fields. We'll respond within 24 hours."
+
+
+        
+
+    },
+    "Footer": {
+        "companyInfo": {
+            "title": "Munjiz Business Solutions",
+            "description": "Leading software development, QA testing, and digital solutions across multiple industries.",
+            "address": "123 Software St, Khartoum, Sudan",
+            "phone": "+249 123 456 789",
+            "email": "info@munjiz.com"
+        }
+    }
+}
